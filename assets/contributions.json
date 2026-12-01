@@ -1,7 +1,7 @@
 {
   "_comment": "Cached contribution calendar, written by scripts/skyline.py. Used when no token is available.",
   "user": "willdannaltairr",
-  "total": 1370,
+  "total": 1374,
   "days": [
     {
       "date": "2025-11-30",
@@ -1465,7 +1465,15 @@
     },
     {
       "date": "2026-11-30",
-      "count": 4
+      "count": 6
+    },
+    {
+      "date": "2026-12-01",
+      "count": 2
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0
     }
   ]
 }
